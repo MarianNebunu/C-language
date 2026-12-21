@@ -1,4 +1,5 @@
-print("Test")
-Test = 0
-if Test == 0:
-    print("Sare")
+def test():
+    print("Gheo")
+    
+def MyPrint():
+    print("Here is Marian")    
